@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Islam Assistant</title>
+  <link rel="stylesheet" href="./work.css">
+</head>
+<body>
+
+<header class="app-header">
+  <h1>AI Islam Assistant</h1>
+</header>
+
+<main class="container">
+
+  <!-- AI помощник -->
+  <button class="ai-card" data-page="ai">
+    🔍 AI-помощник  
+    <span class="ai-sub">Задайте вопрос по Исламу</span>
+  </button>
+
+  <!-- Основные разделы -->
+  <div class="grid">
+    <button class="card" data-page="namaz">Намаз</button>
+    <button class="card" data-page="post">Пост</button>
+    <button class="card" data-page="wudu">Омовение</button>
+    <button class="card" data-page="dua">Ду‘а</button>
+    <button class="card" data-page="zikr">Зикры</button>
+    <button class="card" data-page="hadith">Хадисы</button>
+    <button class="card" data-page="quran">Коран</button>
+    <button class="card" data-page="qibla">Кибла</button>
+    <button class="card" data-page="more">Ещё</button>
+  </div>
+
+</main>
+
+
+<!-- AI страница -->
+<section id="aiPage" class="page hidden">
+  <button class="backBtn">← Назад</button>
+  <h2>AI-помощник</h2>
+
+  <div id="chat" class="chat">
+    <div class="message ai">
+      Ассаляму алейкум 🤍  
+      Задайте свой вопрос.
+    </div>
+  </div>
+
+  <div class="input-box">
+    <input type="text" id="userInput" placeholder="Введите вопрос..." />
+    <button id="sendBtn">➤</button>
+  </div>
+</section>
+
+<!-- Обычные разделы -->
+<section id="contentPage" class="page hidden">
+  <button class="backBtn">← Назад</button>
+  <h2 id="pageTitle"></h2>
+</section>
+
+<!-- Ещё -->
+<section id="morePage" class="page hidden">
+  <button class="backBtn">← Назад</button>
+  <h2>Дополнительно</h2>
+
+  <button class="settings-btn"> Имена Аллаhа </button>
+  <button class="settings-btn"> Заметки </button>
+  <button class="settings-btn"> Исламский календарь </button>
+  <button class="settings-btn">👤 Аккаунт</button>
+  <button class="settings-btn">🌍 Язык</button>
+  <button class="settings-btn" id="themeToggle">🌙 Тема</button>
+  <button class="settings-btn">📍 Страна</button>
+  <button class="settings-btn">📖 Мазхаб</button>
+  <button class="settings-btn">🔒 Конфиденциальность</button>
+</section>
+
+
+
+<script src="./script.js"></script>
+</body>
+</html>
+
